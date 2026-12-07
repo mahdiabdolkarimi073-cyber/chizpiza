@@ -1,0 +1,239 @@
+.perexp-wrap {
+	--perexp-primary: #0f6b4f;
+	--perexp-primary-dark: #0a4c37;
+	--perexp-bg: #f6f8f7;
+	--perexp-border: #dfe5e2;
+	--perexp-text: #1d2b26;
+	--perexp-muted: #5d6f67;
+	--perexp-ok: #16874d;
+	--perexp-warn: #b26a00;
+	--perexp-err: #b3261e;
+	direction: rtl;
+}
+
+.perexp-wrap .perexp-title {
+	font-size: 22px;
+	font-weight: 700;
+	margin: 12px 0 4px;
+	color: var(--perexp-text);
+}
+
+.perexp-wrap .perexp-conn-badge {
+	display: inline-block;
+	padding: 4px 14px;
+	border-radius: 20px;
+	font-size: 13px;
+	margin: 4px 0 12px;
+	border: 1px solid var(--perexp-border);
+	background: #fff;
+}
+
+.perexp-wrap .perexp-conn-badge.is-ok { color: var(--perexp-ok); border-color: #b8dfc9; background: #eef8f1; }
+.perexp-wrap .perexp-conn-badge.is-warn { color: var(--perexp-warn); border-color: #f0dcb8; background: #fdf6e9; }
+
+.perexp-wrap .perexp-tabs { margin-bottom: 14px; }
+.perexp-wrap .nav-tab { font-size: 14px; }
+
+.perexp-wrap .perexp-grid {
+	display: grid;
+	grid-template-columns: 1fr 1.4fr;
+	gap: 18px;
+	align-items: start;
+}
+
+@media (max-width: 1100px) {
+	.perexp-wrap .perexp-grid { grid-template-columns: 1fr; }
+}
+
+.perexp-wrap .perexp-card {
+	background: #fff;
+	border: 1px solid var(--perexp-border);
+	border-radius: 10px;
+	padding: 18px 20px;
+	margin-bottom: 18px;
+	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+.perexp-wrap .perexp-card h2 {
+	font-size: 16px;
+	font-weight: 700;
+	margin: 0 0 12px;
+	padding-bottom: 10px;
+	border-bottom: 1px solid var(--perexp-border);
+	color: var(--perexp-primary-dark);
+}
+
+.perexp-wrap .perexp-form-table th {
+	width: 160px;
+	padding: 14px 0 14px 16px;
+	font-weight: 600;
+}
+
+.perexp-wrap .required { color: var(--perexp-err); }
+
+.perexp-wrap .perexp-table {
+	border-collapse: collapse;
+	width: 100%;
+}
+
+.perexp-wrap .perexp-table th,
+.perexp-wrap .perexp-table td {
+	padding: 9px 10px;
+	vertical-align: middle;
+	font-size: 13px;
+}
+
+.perexp-wrap .perexp-table thead th {
+	background: #f2f5f4;
+	border-bottom: 2px solid var(--perexp-border);
+	font-weight: 700;
+	color: var(--perexp-text);
+}
+
+.perexp-wrap .perexp-table tbody tr {
+	border-bottom: 1px solid #eef1f0;
+	transition: background 0.15s ease;
+}
+
+.perexp-wrap .perexp-table tbody tr:hover { background: #f7faf9; }
+
+.perexp-wrap .perexp-badge {
+	display: inline-block;
+	padding: 3px 12px;
+	border-radius: 14px;
+	font-size: 12px;
+	font-weight: 600;
+	white-space: nowrap;
+}
+
+.perexp-badge.is-ok, .perexp-badge.perexp-status-active, .perexp-badge.perexp-sms-sent, .perexp-badge.perexp-log-sent {
+	background: #e7f5ec; color: var(--perexp-ok); border: 1px solid #bfe3cd;
+}
+.perexp-badge.is-warn, .perexp-badge.perexp-status-near_expiry, .perexp-badge.perexp-sms-pending, .perexp-badge.perexp-log-pending {
+	background: #fdf4e3; color: var(--perexp-warn); border: 1px solid #f0dcae;
+}
+.perexp-badge.perexp-status-expired, .perexp-badge.perexp-sms-failed, .perexp-badge.perexp-log-failed {
+	background: #fdecea; color: var(--perexp-err); border: 1px solid #f2c4c0;
+}
+.perexp-badge.perexp-status-renewed, .perexp-badge.perexp-sms-disabled {
+	background: #e8eef7; color: #2b5ba8; border: 1px solid #c3d6ef;
+}
+
+.perexp-wrap .perexp-actions { white-space: nowrap; }
+.perexp-wrap .perexp-actions form { display: inline-block; margin-inline-start: 4px; }
+
+.perexp-wrap .perexp-btn-danger { color: var(--perexp-err) !important; border-color: #e3b6b3 !important; }
+.perexp-wrap .perexp-btn-danger:hover { background: #fdecea !important; }
+
+.perexp-wrap .button.perexp-btn,
+.perexp-wrap .button-primary.perexp-btn {
+	border-radius: 6px;
+	padding: 4px 18px;
+}
+
+.perexp-wrap .button-primary.perexp-btn {
+	background: var(--perexp-primary);
+	border-color: var(--perexp-primary-dark);
+}
+.perexp-wrap .button-primary.perexp-btn:hover,
+.perexp-wrap .button-primary.perexp-btn:focus {
+	background: var(--perexp-primary-dark);
+	border-color: var(--perexp-primary-dark);
+}
+
+.perexp-wrap .perexp-switch { display: inline-flex; align-items: center; gap: 8px; cursor: pointer; }
+.perexp-wrap .perexp-switch input { display: none; }
+.perexp-wrap .perexp-slider {
+	width: 40px; height: 22px;
+	background: #c4cfc9;
+	border-radius: 22px;
+	position: relative;
+	transition: background 0.2s ease;
+	flex: 0 0 auto;
+}
+.perexp-wrap .perexp-slider::after {
+	content: '';
+	position: absolute;
+	top: 3px; right: 3px;
+	width: 16px; height: 16px;
+	background: #fff;
+	border-radius: 50%;
+	transition: transform 0.2s ease;
+}
+.perexp-wrap .perexp-switch input:checked + .perexp-slider { background: var(--perexp-primary); }
+.perexp-wrap .perexp-switch input:checked + .perexp-slider::after { transform: translateX(-18px); }
+
+.perexp-wrap .perexp-vars { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; }
+.perexp-wrap .perexp-var { direction: ltr; font-size: 12px !important; }
+
+.perexp-wrap .perexp-preview {
+	background: #f2f7f5;
+	border: 1px solid var(--perexp-border);
+	border-radius: 8px;
+	padding: 12px 14px;
+	line-height: 1.8;
+	min-height: 20px;
+}
+
+.perexp-wrap .perexp-filters {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin-bottom: 14px;
+	align-items: center;
+}
+.perexp-wrap .perexp-filters input[type="search"] { min-width: 260px; }
+
+.perexp-wrap .perexp-stats {
+	display: flex;
+	gap: 14px;
+	margin-bottom: 16px;
+	flex-wrap: wrap;
+}
+.perexp-wrap .perexp-stat {
+	flex: 1 1 130px;
+	background: #f7faf9;
+	border: 1px solid var(--perexp-border);
+	border-radius: 8px;
+	padding: 12px 14px;
+	text-align: center;
+}
+.perexp-wrap .perexp-stat-num { display: block; font-size: 24px; font-weight: 700; color: var(--perexp-text); }
+.perexp-wrap .perexp-stat-num.is-ok { color: var(--perexp-ok); }
+.perexp-wrap .perexp-stat-num.is-err { color: var(--perexp-err); }
+.perexp-wrap .perexp-stat-label { font-size: 12px; color: var(--perexp-muted); }
+
+.perexp-wrap .perexp-msg-cell { max-width: 320px; }
+.perexp-wrap .perexp-empty { color: var(--perexp-muted); padding: 18px 0; }
+
+.perexp-wrap .perexp-details { display: inline-block; position: relative; }
+.perexp-wrap .perexp-details summary { list-style: none; cursor: pointer; }
+.perexp-wrap .perexp-details summary::-webkit-details-marker { display: none; }
+.perexp-wrap .perexp-details[open] .perexp-inline-form,
+.perexp-wrap .perexp-inline-form {
+	display: flex;
+	gap: 6px;
+	align-items: center;
+	margin-top: 6px;
+	position: absolute;
+	z-index: 20;
+	background: #fff;
+	border: 1px solid var(--perexp-border);
+	border-radius: 8px;
+	padding: 8px;
+	box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+	top: 100%;
+	right: 0;
+	white-space: nowrap;
+}
+
+.perexp-wrap .perexp-pagination { margin-top: 14px; display: flex; gap: 6px; }
+
+@media (max-width: 782px) {
+	.perexp-wrap .perexp-form-table th { width: auto; display: block; padding-bottom: 4px; }
+	.perexp-wrap .perexp-form-table td { display: block; padding-top: 0; }
+	.perexp-wrap .perexp-table thead { display: none; }
+	.perexp-wrap .perexp-table tbody tr { display: block; border: 1px solid var(--perexp-border); border-radius: 8px; margin-bottom: 10px; padding: 8px; }
+	.perexp-wrap .perexp-table tbody td { display: block; border: none; padding: 4px 6px; }
+	.perexp-wrap .perexp-filters input[type="search"] { min-width: 0; width: 100%; }
+}
